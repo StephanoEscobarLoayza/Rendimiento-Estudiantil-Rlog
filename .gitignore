@@ -1,0 +1,19 @@
+# Secrets locales — NUNCA subir al repositorio
+.streamlit/secrets.toml
+
+# Archivos de datos locales (los datos están en Supabase)
+*.csv
+*.xlsx
+*.xls
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+venv/
+.venv/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
